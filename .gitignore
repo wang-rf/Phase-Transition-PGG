@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+
+# Data and logs (Keep directory structure but ignore contents)
+data/logs/*.csv
+!data/logs/.gitkeep
+
+# Ollama logs
+ollama.log
